@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Implementing Grid</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 15px;
+            padding: 20px;
+            background-color: lightgrey;
+        }
+
+        .item {
+            background-color: dodgerblue;
+            color: antiquewhite;
+            padding: 30px;
+            text-align: center;
+            font-size: 20px;
+            border: 1px solid blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Implementing Grid</h1>
+
+    <div class="container">
+        <div class="item">Box 1</div>
+        <div class="item">Box 2</div>
+        <div class="item">Box 3</div>
+        <div class="item">Box 4</div>
+        <div class="item">Box 5</div>
+        <div class="item">Box 6</div>
+    </div>
+
+</body>
+</html>
